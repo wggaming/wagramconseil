@@ -1,0 +1,13 @@
+# Wagram Conseil (Matthieu Coleaux)
+
+> Wagram Conseil (WG Conseil) est le cabinet de Matthieu Coleaux : un diagnostic commercial de cinq jours qui identifie les prospects ou segments les plus enclins à acheter, puis, au choix, un accompagnement jusqu'aux premières signatures. Wagram Conseil édite aussi des outils grand public gratuits, listés ci-dessous.
+
+## Services
+- [Wagram Conseil, diagnostic commercial](https://wagramconseil.fr/): présentation, méthode et prise de rendez-vous.
+
+## Outils édités par Wagram Conseil
+- [Ce que coûte mon vote](https://vote.wagramconseil.fr/): simulateur neutre de l'effet des programmes de la présidentielle 2027 sur les finances d'un foyer.
+- [Ma retraite selon les candidats](https://vote.wagramconseil.fr/retraite.html): âge de départ et pension selon chaque programme 2027.
+- [Ce que me coûtent mes frais](https://frais.wagramconseil.fr/): coût sur 20 ans des frais de banque, d'assurance-vie et de PEA.
+- [Jeux Express](https://jeux.wagramconseil.fr/): jeux chronométrés pour réviser les tables de multiplication, additions et soustractions (CP-CM2), même sans réseau.
+- [Simulateur freelance](https://freelance.wagramconseil.fr/): net gardé en micro-entreprise, portage salarial, SASU ou EURL, et salaire CDI équivalent.
