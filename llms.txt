@@ -11,3 +11,4 @@
 - [Ce que me coûtent mes frais](https://frais.wagramconseil.fr/): coût sur 20 ans des frais de banque, d'assurance-vie et de PEA.
 - [Jeux Express](https://jeux.wagramconseil.fr/): jeux chronométrés pour réviser les tables de multiplication, additions et soustractions (CP-CM2), même sans réseau.
 - [Simulateur freelance](https://freelance.wagramconseil.fr/): net gardé en micro-entreprise, portage salarial, SASU ou EURL, et salaire CDI équivalent.
+- [Ma dictée](https://dictee.wagramconseil.fr/): dictées lues à voix haute du CP au CM2, que l'enfant fait seul.
