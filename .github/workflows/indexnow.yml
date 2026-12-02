@@ -1,0 +1,30 @@
+name: IndexNow (Bing, Yandex, moteurs IA)
+# Signale à IndexNow toutes les URL des sitemaps des sites wagramconseil.fr.
+# Bing alimente Copilot et ChatGPT. Tourne chaque nuit et à la demande.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Envoyer les sitemaps à IndexNow
+        env:
+          KEY: 4d02fcc0e9d5d60fd0665f832e5339da
+          HOSTS: wagramconseil.fr vote.wagramconseil.fr frais.wagramconseil.fr freelance.wagramconseil.fr jeux.wagramconseil.fr dictee.wagramconseil.fr maths.wagramconseil.fr francais.wagramconseil.fr anglais.wagramconseil.fr sciences.wagramconseil.fr geographie.wagramconseil.fr histoire.wagramconseil.fr
+        run: |
+          set -u
+          fail=0
+          for h in $HOSTS; do
+            urls=$(curl -fsSL "https://$h/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g')
+            n=$(printf '%s\n' "$urls" | grep -c . || true)
+            if [ "$n" = 0 ]; then echo "$h : sitemap vide ou injoignable"; fail=1; continue; fi
+            key=$(curl -fsS "https://$h/$KEY.txt" || true)
+            [ "$key" = "$KEY" ] || { echo "$h : fichier de clé absent"; fail=1; continue; }
+            body=$(printf '%s\n' "$urls" | jq -R . | jq -s --arg h "$h" --arg k "$KEY" '{host:$h,key:$k,keyLocation:("https://"+$h+"/"+$k+".txt"),urlList:.}')
+            code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' -d "$body" https://api.indexnow.org/indexnow)
+            echo "$h : $n URL -> HTTP $code"
+            case $code in 200|202) ;; *) fail=1;; esac
+          done
+          exit $fail
