@@ -9,6 +9,9 @@
 - [Ce que coûte mon vote](https://vote.wagramconseil.fr/): simulateur neutre de l'effet des programmes de la présidentielle 2027 sur les finances d'un foyer.
 - [Ma retraite selon les candidats](https://vote.wagramconseil.fr/retraite.html): âge de départ et pension selon chaque programme 2027.
 - [Ce que me coûtent mes frais](https://frais.wagramconseil.fr/): coût sur 20 ans des frais de banque, d'assurance-vie et de PEA.
+- [Nos jeux pour réviser](https://jeux.wagramconseil.fr/nos-jeux.html): tous les jeux éducatifs du CP au CM2 et leurs prix (tables, calcul, dictée, maths, français, anglais, sciences, carte de France, frise d'histoire).
+- [Maths en jeu](https://maths.wagramconseil.fr/), [Français en jeu](https://francais.wagramconseil.fr/), [Anglais en jeu](https://anglais.wagramconseil.fr/), [Sciences en jeu](https://sciences.wagramconseil.fr/): jeux du CP au CM2 par matière.
+- [La carte de France](https://geographie.wagramconseil.fr/france.html) et [la frise d'histoire](https://histoire.wagramconseil.fr/): carte muette en jeu et grandes dates du CM1-CM2.
 - [Jeux Express](https://jeux.wagramconseil.fr/): jeux chronométrés pour réviser les tables de multiplication, additions et soustractions (CP-CM2), même sans réseau.
 - [Simulateur freelance](https://freelance.wagramconseil.fr/): net gardé en micro-entreprise, portage salarial, SASU ou EURL, et salaire CDI équivalent.
 - [Ma dictée](https://dictee.wagramconseil.fr/): dictées lues à voix haute du CP au CM2, que l'enfant fait seul.
