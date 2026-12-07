@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matthieu Coleaux</title>
-<meta name="description" content="Matthieu Coleaux, Wagram Conseil. Un diagnostic commercial de cinq jours qui identifie les prospects, ou les segments de prospects, les plus enclins à acheter, puis, si vous le souhaitez, un accompagnement jusqu'aux premières signatures.">
+<title>Diagnostic commercial pour dirigeants · Matthieu Coleaux, Wagram Conseil</title>
+<meta name="description" content="Diagnostic commercial en cinq jours pour dirigeants de PME et d'ETI : 20 comptes à privilégier, 10 messages d'approche, 3 axes et un plan, à partir de votre CRM. Forfait 5 000 € HT. Matthieu Coleaux, Wagram Conseil.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0D625D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -13,6 +15,13 @@
 <meta property="og:description" content="Un diagnostic commercial qui identifie les prospects, ou les segments de prospects, les plus enclins à acheter, puis, si vous le souhaitez, un accompagnement jusqu'aux premières signatures.">
 <meta property="og:url" content="https://wagramconseil.fr/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Wagram Conseil">
+<meta property="og:image" content="https://wagramconseil.fr/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Diagnostic commercial en cinq jours : 20 comptes classés, 10 messages d'approche, 3 axes, 1 plan. Matthieu Coleaux, Wagram Conseil.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 /* Layout : un cabinet qu'on consulte. On prend rendez-vous, on vient pour un diagnostic, le suivi vient ensuite. Colonne éditoriale, bandes alternées. */
 :root{
@@ -75,6 +84,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .faq-sec{border-top:1px solid var(--line)}
 .relay-sec{border-top:1px solid var(--line)}
 .sites{display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem;padding-top:1rem;border-top:1px solid var(--line)}
+.sites summary{cursor:pointer}
+.sites[open] summary{margin-bottom:.6rem}
 .sites ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}
 .sites li{display:flex;flex-direction:column;font-size:.95rem}
 .sites li span{color:var(--muted)}
@@ -162,6 +173,7 @@ textarea{min-height:7.5rem;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
 .status{font-size:.92rem;color:var(--muted);min-height:1.4em}
 .direct{display:flex;flex-direction:column;gap:.6rem;margin-top:1.2rem}
+.direct .mail{align-self:flex-start;text-decoration:none}
 .direct code{font-family:var(--f-mono);font-size:.92rem;background:var(--surface);border:1px solid var(--line);padding:.3rem .55rem;border-radius:5px;user-select:all;word-break:break-all;align-self:flex-start}
 .hp{position:absolute;left:-9999px}
 
@@ -182,7 +194,8 @@ footer details p{margin-top:.6rem;max-width:70ch}
   .nav a:not(.rdv){display:none}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://wagramconseil.fr/#org", "name": "Wagram Conseil", "alternateName": "WG Conseil", "url": "https://wagramconseil.fr/", "founder": {"@id": "https://wagramconseil.fr/#matthieu"}, "description": "Cabinet de diagnostic commercial et éditeur de simulateurs et de jeux éducatifs gratuits."}, {"@type": "Person", "@id": "https://wagramconseil.fr/#matthieu", "name": "Matthieu Coleaux", "jobTitle": "Fondateur, Wagram Conseil", "worksFor": {"@id": "https://wagramconseil.fr/#org"}, "sameAs": ["https://www.linkedin.com/in/matthieucole/"]}, {"@type": "WebSite", "@id": "https://wagramconseil.fr/#site", "url": "https://wagramconseil.fr/", "name": "Wagram Conseil", "inLanguage": "fr-FR", "publisher": {"@id": "https://wagramconseil.fr/#org"}}, {"@type": "ItemList", "name": "Sites édités par Wagram Conseil", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://vote.wagramconseil.fr/"}, {"@type": "ListItem", "position": 2, "url": "https://frais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 3, "url": "https://freelance.wagramconseil.fr/"}, {"@type": "ListItem", "position": 4, "url": "https://jeux.wagramconseil.fr/"}, {"@type": "ListItem", "position": 5, "url": "https://dictee.wagramconseil.fr/"}, {"@type": "ListItem", "position": 6, "url": "https://maths.wagramconseil.fr/"}, {"@type": "ListItem", "position": 7, "url": "https://francais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 8, "url": "https://anglais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 9, "url": "https://sciences.wagramconseil.fr/"}, {"@type": "ListItem", "position": 10, "url": "https://geographie.wagramconseil.fr/"}, {"@type": "ListItem", "position": 11, "url": "https://histoire.wagramconseil.fr/"}]}]}</script>
+<script src="stats.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://wagramconseil.fr/#org", "name": "Wagram Conseil", "alternateName": "WG Conseil", "url": "https://wagramconseil.fr/", "founder": {"@id": "https://wagramconseil.fr/#matthieu"}, "description": "Cabinet de diagnostic commercial et éditeur de simulateurs et de jeux éducatifs gratuits."}, {"@type": "Person", "@id": "https://wagramconseil.fr/#matthieu", "name": "Matthieu Coleaux", "jobTitle": "Fondateur, Wagram Conseil", "worksFor": {"@id": "https://wagramconseil.fr/#org"}, "sameAs": ["https://www.linkedin.com/in/matthieucole/"]}, {"@type": "WebSite", "@id": "https://wagramconseil.fr/#site", "url": "https://wagramconseil.fr/", "name": "Wagram Conseil", "inLanguage": "fr-FR", "publisher": {"@id": "https://wagramconseil.fr/#org"}}, {"@type": "ItemList", "name": "Sites édités par Wagram Conseil", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://vote.wagramconseil.fr/"}, {"@type": "ListItem", "position": 2, "url": "https://frais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 3, "url": "https://freelance.wagramconseil.fr/"}, {"@type": "ListItem", "position": 4, "url": "https://jeux.wagramconseil.fr/"}, {"@type": "ListItem", "position": 5, "url": "https://dictee.wagramconseil.fr/"}, {"@type": "ListItem", "position": 6, "url": "https://maths.wagramconseil.fr/"}, {"@type": "ListItem", "position": 7, "url": "https://francais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 8, "url": "https://anglais.wagramconseil.fr/"}, {"@type": "ListItem", "position": 9, "url": "https://sciences.wagramconseil.fr/"}, {"@type": "ListItem", "position": 10, "url": "https://geographie.wagramconseil.fr/"}, {"@type": "ListItem", "position": 11, "url": "https://histoire.wagramconseil.fr/"}]}, {"@type": "ProfessionalService", "@id": "https://wagramconseil.fr/#service", "name": "Wagram Conseil, diagnostic commercial", "url": "https://wagramconseil.fr/", "image": "https://wagramconseil.fr/og.png", "email": "matthieu@wagramconseil.fr", "areaServed": {"@type": "Country", "name": "France"}, "address": {"@type": "PostalAddress", "addressLocality": "Paris", "postalCode": "75017", "addressCountry": "FR"}, "provider": {"@id": "https://wagramconseil.fr/#org"}, "founder": {"@id": "https://wagramconseil.fr/#matthieu"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Prestations", "itemListElement": [{"@type": "Offer", "name": "Diagnostic commercial en cinq jours", "description": "20 comptes classés avec l'interlocuteur et la raison de l'appeler maintenant, 10 messages d'approche, 3 axes prioritaires chiffrés sur votre CRM, 1 plan de déploiement.", "price": "5000", "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "price": "5000", "priceCurrency": "EUR", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "Accompagnement jusqu'aux premières signatures", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "1000", "priceCurrency": "EUR", "unitText": "jour", "valueAddedTaxIncluded": false}}]}}, {"@type": "FAQPage", "@id": "https://wagramconseil.fr/#faq", "mainEntity": [{"@type": "Question", "name": "Notre CRM est incomplet. Le diagnostic reste-t-il possible ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, c'est le cas le plus fréquent. Un export, même imparfait, complété par vos propositions commerciales et un entretien avec vos équipes, suffit. Le diagnostic précise aussi les quelques informations à fiabiliser en priorité."}}, {"@type": "Question", "name": "Pourquoi ne pas confier ce travail à notre direction commerciale ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle y est associée dès le cadrage, et les livrables lui sont destinés. Un regard extérieur apporte un temps consacré exclusivement au sujet et une lecture sans a priori des comptes perdus ou délaissés."}}, {"@type": "Question", "name": "Combien de temps cela demande-t-il à nos équipes ?", "acceptedAnswer": {"@type": "Answer", "text": "Environ une demi-journée au total : deux heures de cadrage avec la direction, puis trente minutes avec chaque commercial."}}, {"@type": "Question", "name": "Sommes-nous tenus de poursuivre avec vous ensuite ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Les livrables vous restent acquis et sont conçus pour être utilisés par vos équipes, avec ou sans moi."}}, {"@type": "Question", "name": "Quand le diagnostic peut-il commencer ?", "acceptedAnswer": {"@type": "Answer", "text": "Cela dépend des missions en cours. Je vous indique une date dès notre premier entretien."}}]}]}</script>
 </head>
 <body>
 
@@ -338,8 +351,8 @@ footer details p{margin-top:.6rem;max-width:70ch}
           <p>Plus récemment, j'ai créé une business unit au sein d'un cabinet de conseil et l'ai portée à 2 millions d'euros de chiffre d'affaires annuel en un an, avec l'équipe que j'ai recrutée. C'est ce savoir-faire que je mets à votre disposition après le diagnostic.</p>
         </div>
         <p><a href="https://www.linkedin.com/in/matthieucole/" rel="noopener">Mon profil LinkedIn</a></p>
-        <div class="sites">
-          <p class="eyebrow">Sites que j'ai conçus</p>
+        <details class="sites">
+          <summary class="eyebrow">Les outils gratuits que j'ai conçus (16)</summary>
           <ul>
             <li><a href="https://vote.wagramconseil.fr/" rel="noopener">Ce que coûte mon vote</a><span>Un simulateur de l'effet des programmes politiques sur les finances d'un foyer.</span></li>
             <li><a href="https://vote.wagramconseil.fr/retraite.html" rel="noopener">Ma retraite selon les candidats</a><span>L'âge de départ et la pension selon le programme de chaque candidat.</span></li>
@@ -358,7 +371,7 @@ footer details p{margin-top:.6rem;max-width:70ch}
             <li><a href="https://vote.wagramconseil.fr/smic-2027.html" rel="noopener">SMIC 2027 selon les candidats</a><span>Ce que proposent les programmes de la présidentielle pour le SMIC.</span></li>
             <li><a href="https://frais.wagramconseil.fr/frais-assurance-vie.html" rel="noopener">Frais d'assurance-vie</a><span>Les frais moyens et ce qu'ils coûtent sur vingt ans.</span></li>
           </ul>
-        </div>
+        </details>
       </div>
       <ul class="timeline">
         <li><span class="y">2025 →</span><div><b>Création d'une business unit, cabinet de conseil</b><br><span>De zéro à 2 M€ de chiffre d'affaires annuel en un an</span></div></li>
@@ -433,8 +446,8 @@ footer details p{margin-top:.6rem;max-width:70ch}
         <p class="lede">Présentez-moi en quelques lignes votre activité et vos objectifs de développement. Je vous réponds sous deux jours ouvrés en vous indiquant mes disponibilités ou, le cas échéant, un interlocuteur plus approprié.</p>
         <div class="direct">
           <span class="eyebrow">Ou directement</span>
-          <code id="mail">matthieu@wagramconseil.fr</code>
-          <a href="https://www.linkedin.com/in/matthieucole/" rel="noopener">M'écrire sur LinkedIn</a>
+          <a id="mail" class="mail" href="mailto:matthieu@wagramconseil.fr?subject=Diagnostic%20commercial" data-track="mail-clic"><code>matthieu@wagramconseil.fr</code></a>
+          <a href="https://www.linkedin.com/in/matthieucole/" rel="noopener" data-track="linkedin-clic">M'écrire sur LinkedIn</a>
         </div>
       </div>
       <form id="contact-form" novalidate>
@@ -458,7 +471,7 @@ footer details p{margin-top:.6rem;max-width:70ch}
     <details>
       <summary>Mentions légales</summary>
       <p>Éditeur : WG Conseil, société par actions simplifiée au capital de 1 000 €, SIREN 993 059 294. Siège social : Paris 17e. TVA intracommunautaire FR16 993 059 294. Directeur de la publication : Matthieu Coleaux, président. Contact : matthieu@wagramconseil.fr.</p>
-      <p>Hébergement : GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Les messages envoyés par le formulaire sont acheminés par Web3Forms et servent uniquement à vous répondre ; ils sont supprimés au bout de trois ans sans échange.</p>
+      <p>Hébergement : GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Les messages envoyés par le formulaire sont acheminés par Web3Forms et servent uniquement à vous répondre ; ils sont supprimés au bout de trois ans sans échange. La fréquentation est mesurée par GoatCounter, sans cookie ni donnée personnelle.</p>
     </details>
   </div>
 </footer>
@@ -469,7 +482,7 @@ footer details p{margin-top:.6rem;max-width:70ch}
   var st = document.getElementById('memo-status');
   document.getElementById('memo-mail').href = 'mailto:?subject=' + encodeURIComponent('Un diagnostic commercial qui pourrait nous être utile') + '&body=' + encodeURIComponent(t);
   document.getElementById('memo-copy').addEventListener('click', function(){
-    function ok(){ st.textContent = 'Texte copié.'; }
+    function ok(){ st.textContent = 'Texte copié.'; track('resume-copie'); }
     function ko(){ st.textContent = 'La copie automatique est indisponible : sélectionnez le texte ci-dessus.'; }
     if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(ok, ko); } else { ko(); }
   });
@@ -489,14 +502,24 @@ footer details p{margin-top:.6rem;max-width:70ch}
       method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
       body: JSON.stringify({access_key:KEY, subject:'Wagram Conseil : demande de rendez-vous', from_name:'wagramconseil.fr', name:name, entreprise:form.company.value.trim(), email:email, message:msg})
     }).then(function(r){return r.json()}).then(function(d){
-      if(d && d.success){ form.reset(); status.textContent = 'Demande envoyée. Je vous réponds sous deux jours ouvrés.'; }
+      if(d && d.success){ track('form-envoye'); form.reset(); status.textContent = 'Demande envoyée. Je vous réponds sous deux jours ouvrés.'; }
       else throw new Error();
     }).catch(function(){
-      status.textContent = "L'envoi n'a pas abouti. Écrivez-moi à matthieu@wagramconseil.fr.";
+      track('form-echec'); status.textContent = "L'envoi n'a pas abouti. Écrivez-moi à matthieu@wagramconseil.fr.";
     });
   });
 })();
 </script>
 
+<script>
+/* Clics à suivre : rendez-vous, mail, LinkedIn, résumé, et sorties vers les autres sites. */
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a'); if(!a) return;
+  if(a.dataset.track){ track(a.dataset.track); return; }
+  if(a.id === 'memo-mail'){ track('resume-mail'); return; }
+  if(a.getAttribute('href') === '#rendez-vous'){ track('rdv-clic'); return; }
+  if(a.hostname && a.hostname !== location.hostname && /wagramconseil\.fr$/.test(a.hostname)){ track('sortie-' + a.hostname.split('.')[0]); }
+});
+</script>
 </body>
 </html>
