@@ -83,11 +83,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .deal-cta{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:1.4rem;color:var(--muted);font-size:.95rem}
 .faq-sec{border-top:1px solid var(--line)}
 .relay-sec{border-top:1px solid var(--line)}
-.sites{display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem;padding-top:1rem;border-top:1px solid var(--line)}
-.sites summary{cursor:pointer}
-.sites[open] summary{margin-bottom:.6rem}
-.sites ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}
-.sites li{display:flex;flex-direction:column;font-size:.95rem}
+.sites ul{list-style:none;margin:.6rem 0 0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.sites li{display:flex;flex-direction:column;font-size:.85rem}
 .sites li span{color:var(--muted)}
 .relay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
 .memo{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:1.3rem;display:flex;flex-direction:column;gap:1rem}
@@ -351,27 +348,6 @@ footer details p{margin-top:.6rem;max-width:70ch}
           <p>Plus récemment, j'ai créé une business unit au sein d'un cabinet de conseil et l'ai portée à 2 millions d'euros de chiffre d'affaires annuel en un an, avec l'équipe que j'ai recrutée. C'est ce savoir-faire que je mets à votre disposition après le diagnostic.</p>
         </div>
         <p><a href="https://www.linkedin.com/in/matthieucole/" rel="noopener">Mon profil LinkedIn</a></p>
-        <details class="sites">
-          <summary class="eyebrow">Les outils gratuits que j'ai conçus (16)</summary>
-          <ul>
-            <li><a href="https://vote.wagramconseil.fr/" rel="noopener">Ce que coûte mon vote</a><span>Un simulateur de l'effet des programmes politiques sur les finances d'un foyer.</span></li>
-            <li><a href="https://vote.wagramconseil.fr/retraite.html" rel="noopener">Ma retraite selon les candidats</a><span>L'âge de départ et la pension selon le programme de chaque candidat.</span></li>
-            <li><a href="https://frais.wagramconseil.fr/" rel="noopener">Ce que me coûtent mes frais</a><span>Le coût sur vingt ans des frais de banque, d'assurance-vie et de PEA.</span></li>
-            <li><a href="https://jeux.wagramconseil.fr/nos-jeux.html" rel="noopener">Nos jeux pour réviser</a><span>Tous les jeux éducatifs du CP au CM2 : tables, calcul, dictée, maths, français, anglais, sciences, carte de France et frise d'histoire.</span></li>
-            <li><a href="https://maths.wagramconseil.fr/" rel="noopener">Maths en jeu</a><span>Nombres, problèmes, fractions, décimaux et mesures, du CP au CM2.</span></li>
-            <li><a href="https://francais.wagramconseil.fr/" rel="noopener">Français en jeu</a><span>Lecture, sons, conjugaison et grammaire, du CP au CM2.</span></li>
-            <li><a href="https://anglais.wagramconseil.fr/" rel="noopener">Anglais en jeu</a><span>Premiers mots, phrases et grammaire, avec une voix britannique.</span></li>
-            <li><a href="https://sciences.wagramconseil.fr/" rel="noopener">Sciences en jeu</a><span>Le vivant, l'eau, le ciel, le corps humain et l'énergie, du CP au CM2.</span></li>
-            <li><a href="https://histoire.wagramconseil.fr/" rel="noopener">La frise d'histoire</a><span>Les repères d'histoire du CM1 et du CM2, de Clovis à l'euro.</span></li>
-            <li><a href="https://jeux.wagramconseil.fr/" rel="noopener">Jeux Express</a><span>Deux jeux pour réviser les tables de multiplication, les additions et les soustractions, du CP au CM2.</span></li>
-            <li><a href="https://dictee.wagramconseil.fr/" rel="noopener">Ma dictée</a><span>Des dictées lues à voix haute, du CP au CM2, que l'enfant fait seul.</span></li>
-            <li><a href="https://geographie.wagramconseil.fr/" rel="noopener">Le jeu des 13 régions</a><span>Un puzzle de la carte de France pour apprendre les régions et leurs chefs-lieux.</span></li>
-            <li><a href="https://freelance.wagramconseil.fr/" rel="noopener">Simulateur freelance</a><span>Ce que l'on garde vraiment en micro-entreprise, en portage, en SASU ou en EURL.</span></li>
-            <li><a href="https://freelance.wagramconseil.fr/tjm-salaire-cdi.html" rel="noopener">TJM et salaire CDI équivalent</a><span>Le tableau 2026 du salaire brut CDI qui correspond à un TJM de 300 à 1 000 € par jour.</span></li>
-            <li><a href="https://vote.wagramconseil.fr/smic-2027.html" rel="noopener">SMIC 2027 selon les candidats</a><span>Ce que proposent les programmes de la présidentielle pour le SMIC.</span></li>
-            <li><a href="https://frais.wagramconseil.fr/frais-assurance-vie.html" rel="noopener">Frais d'assurance-vie</a><span>Les frais moyens et ce qu'ils coûtent sur vingt ans.</span></li>
-          </ul>
-        </details>
       </div>
       <ul class="timeline">
         <li><span class="y">2025 →</span><div><b>Création d'une business unit, cabinet de conseil</b><br><span>De zéro à 2 M€ de chiffre d'affaires annuel en un an</span></div></li>
@@ -468,6 +444,27 @@ footer details p{margin-top:.6rem;max-width:70ch}
 <footer>
   <div class="wrap">
     <p>© 2026 Wagram Conseil, marque de WG Conseil</p>
+    <details class="sites">
+      <summary>Autres outils édités par Wagram Conseil</summary>
+      <ul>
+            <li><a href="https://vote.wagramconseil.fr/" rel="noopener">Ce que coûte mon vote</a><span>Un simulateur de l'effet des programmes politiques sur les finances d'un foyer.</span></li>
+            <li><a href="https://vote.wagramconseil.fr/retraite.html" rel="noopener">Ma retraite selon les candidats</a><span>L'âge de départ et la pension selon le programme de chaque candidat.</span></li>
+            <li><a href="https://frais.wagramconseil.fr/" rel="noopener">Ce que me coûtent mes frais</a><span>Le coût sur vingt ans des frais de banque, d'assurance-vie et de PEA.</span></li>
+            <li><a href="https://jeux.wagramconseil.fr/nos-jeux.html" rel="noopener">Nos jeux pour réviser</a><span>Tous les jeux éducatifs du CP au CM2 : tables, calcul, dictée, maths, français, anglais, sciences, carte de France et frise d'histoire.</span></li>
+            <li><a href="https://maths.wagramconseil.fr/" rel="noopener">Maths en jeu</a><span>Nombres, problèmes, fractions, décimaux et mesures, du CP au CM2.</span></li>
+            <li><a href="https://francais.wagramconseil.fr/" rel="noopener">Français en jeu</a><span>Lecture, sons, conjugaison et grammaire, du CP au CM2.</span></li>
+            <li><a href="https://anglais.wagramconseil.fr/" rel="noopener">Anglais en jeu</a><span>Premiers mots, phrases et grammaire, avec une voix britannique.</span></li>
+            <li><a href="https://sciences.wagramconseil.fr/" rel="noopener">Sciences en jeu</a><span>Le vivant, l'eau, le ciel, le corps humain et l'énergie, du CP au CM2.</span></li>
+            <li><a href="https://histoire.wagramconseil.fr/" rel="noopener">La frise d'histoire</a><span>Les repères d'histoire du CM1 et du CM2, de Clovis à l'euro.</span></li>
+            <li><a href="https://jeux.wagramconseil.fr/" rel="noopener">Jeux Express</a><span>Deux jeux pour réviser les tables de multiplication, les additions et les soustractions, du CP au CM2.</span></li>
+            <li><a href="https://dictee.wagramconseil.fr/" rel="noopener">Ma dictée</a><span>Des dictées lues à voix haute, du CP au CM2, que l'enfant fait seul.</span></li>
+            <li><a href="https://geographie.wagramconseil.fr/" rel="noopener">Le jeu des 13 régions</a><span>Un puzzle de la carte de France pour apprendre les régions et leurs chefs-lieux.</span></li>
+            <li><a href="https://freelance.wagramconseil.fr/" rel="noopener">Simulateur freelance</a><span>Ce que l'on garde vraiment en micro-entreprise, en portage, en SASU ou en EURL.</span></li>
+            <li><a href="https://freelance.wagramconseil.fr/tjm-salaire-cdi.html" rel="noopener">TJM et salaire CDI équivalent</a><span>Le tableau 2026 du salaire brut CDI qui correspond à un TJM de 300 à 1 000 € par jour.</span></li>
+            <li><a href="https://vote.wagramconseil.fr/smic-2027.html" rel="noopener">SMIC 2027 selon les candidats</a><span>Ce que proposent les programmes de la présidentielle pour le SMIC.</span></li>
+            <li><a href="https://frais.wagramconseil.fr/frais-assurance-vie.html" rel="noopener">Frais d'assurance-vie</a><span>Les frais moyens et ce qu'ils coûtent sur vingt ans.</span></li>
+          </ul>
+    </details>
     <details>
       <summary>Mentions légales</summary>
       <p>Éditeur : WG Conseil, société par actions simplifiée au capital de 1 000 €, SIREN 993 059 294. Siège social : Paris 17e. TVA intracommunautaire FR16 993 059 294. Directeur de la publication : Matthieu Coleaux, président. Contact : matthieu@wagramconseil.fr.</p>
